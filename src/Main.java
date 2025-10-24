@@ -12,10 +12,12 @@ public class Main {
         Deposito deposito = new Deposito();
 
         // Productos iniciales.
-        deposito.agregarProducto(new Producto("Papa", 1500, 5));
-        deposito.agregarProducto(new Producto("Queso", 450, 6));
-        deposito.agregarProducto(new Producto("Salame", 854, 3));
-        deposito.agregarProducto(new Producto("Tomate", 720, 7));
+        deposito.agregarProducto(new Producto("Monitor Full HD 24''", 199.99, 15));
+        deposito.agregarProducto(new Producto("Disco SSD 1TB", 115.50, 22));
+        deposito.agregarProducto(new Producto("Router WiFi 6", 189.00, 10));
+        deposito.agregarProducto(new Producto("Tarjeta Gráfica GTX", 750.00, 5));
+        deposito.agregarProducto(new Producto("Audífonos Noise Cancelling", 279.95, 18));
+        deposito.agregarProducto(new Producto("Teclado Mecánico RGB", 125.40, 30));
 
         int opcionUsuario;
 
